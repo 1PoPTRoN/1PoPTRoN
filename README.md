@@ -2,19 +2,20 @@
 
 I'm **Arpit Raj**, aka **p0ptr0n**, candidate for a Master's in Explorelogy since 2021.
 
-`Living on Arch Linux.`  
+`Living on Linux machine.`  
 `Explore when I feel lazy.`  
 `Open-source enjoyer, low-level curious.`
 
 ### > Currently
-- Contributing to **CNCF** chaos engineering with **[krkn-chaos](https://github.com/pulls?q=is%3Amerged+is%3Apr+author%3A1PoPTRoN+archived%3Afalse+org%3Akrkn-chaos)**
+- Contributing to **CNCF** chaos engineering with **[krkn-chaos](https://github.com/pulls?q=is%3Amerged+is%3Apr+author%3A1PoPTRoN+archived%3Afalse+org%3Akrkn-chaos)** 
 - Exploring **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw/pulls?q=is%3Apr+is%3Amerged+author%3A1PoPTRoN+)** open-source projects
+- Diving into Artificial Intelligence (AI) in Cybersecurity
 
 ### > Stack & Tools
 - **OS:** `Arch Linux` (btw) & `macOS`
-- **Langs:** `.c` `.bash` `.cpp` `.py` `.asm` `.go` `.rs` `.java`
-- **Web:** `.html` `.css` `.js`
-- **Tools:** `Git` `Ghostty` `ClaudeCode` `HermesAgent` `Odysseus`
+- **Langs:** `C` `C++` `Python` `Bash` `Assembly` `Rust` `SQL`
+- **Web:** `HTML` `CSS` `JavaScript`
+- **Tools:** `Git` `Ghostty` `ClaudeCode` `HermesAgent` `OmniRoute`
 
 ### > Talk to me about
 - Linux rabbit holes
