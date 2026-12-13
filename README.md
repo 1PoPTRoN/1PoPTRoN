@@ -3,9 +3,9 @@
 I'm a CS (AI/ML) student at Polaris School of Technology in Bengaluru. I work on open-source security for cloud-native tooling, mostly CI gates that fail open, GitHub Actions that trust too much, and supply-chain hardening in CNCF projects.
 
 **Where I contribute:**
-- **[kubescape](https://github.com/kubescape/kubescape)** (CNCF): 28 merged PRs across kubescape and kubevuln. These include keyless cosign signing for release assets, Argon2id key derivation for encrypted reports, fail-closed scanning on unknown-severity findings, and blocking shell injection in a composite GitHub Action.
-- **[krkn-chaos](https://github.com/pulls?q=is%3Amerged+is%3Apr+author%3A1PoPTRoN+archived%3Afalse+org%3Akrkn-chaos)** (CNCF): 10 merged PRs, plus 2 in krkn-ai. These include a GitHub Actions script-injection fix, tempfile security, HTTP connection pooling for health checks, and Prometheus alert validation.
-- **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw/pulls?q=is%3Apr+is%3Amerged+author%3A1PoPTRoN+)**: 6+ merged PRs, credited in the v0.0.57 release. They cover sandbox name validation and egress/proxy hardening.
+- **[kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+state%3Amerged+author%3A1PoPTRoN)** (CNCF): 28 merged PRs across kubescape and kubevuln. These include keyless cosign signing for release assets, Argon2id key derivation for encrypted reports, fail-closed scanning on unknown-severity findings, and blocking shell injection in a composite GitHub Action.
+- **[krkn-chaos](https://github.com/krkn-chaos/krkn/pulls?q=is%3Apr+state%3Amerged+author%3A1PoPTRoN)** (CNCF): 10 merged PRs, plus 2 in krkn-ai. These include a GitHub Actions script-injection fix, tempfile security, HTTP connection pooling for health checks, and Prometheus alert validation.
+- **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw/pulls?q=is%3Apr+state%3Amerged+author%3A1PoPTRoN)**: 6+ merged PRs, credited in the v0.0.57 release. They cover sandbox name validation and egress/proxy hardening.
 
 **Currently working with:** Python, Go, Bash, C, Rust, TypeScript, FastAPI, React, Docker, Kubernetes, GitHub Actions, Prometheus.
 
